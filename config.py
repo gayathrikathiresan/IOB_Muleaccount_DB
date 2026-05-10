@@ -1,0 +1,6 @@
+DATABASE_PATH = "mule_database.db"
+EXPORT_DIR = "exports"
+DATA_DIR = "data"
+CUSTOMER_CSV = "exports/customers.csv"
+ACCOUNT_CSV = "exports/accounts.csv"
+TRANSACTION_CSV = "exports/transactions.csv"
